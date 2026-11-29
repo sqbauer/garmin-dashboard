@@ -1,43 +1,43 @@
 {
-  "updated": "2026-11-28 15:56 UTC",
-  "today": "2026-11-28",
+  "updated": "2026-11-29 15:58 UTC",
+  "today": "2026-11-29",
   "name": "Staf Bauer",
   "daily": {
-    "steps": 5384,
+    "steps": 1856,
     "step_goal": 11000,
-    "calories_total": 2073.0,
-    "calories_active": 480.0,
-    "distance_m": 4532,
+    "calories_total": 1765.0,
+    "calories_active": 210.0,
+    "distance_m": 1562,
     "floors": null,
     "stress_avg": 32,
-    "body_battery_high": 54,
-    "body_battery_low": 15,
+    "body_battery_high": 29,
+    "body_battery_low": 10,
     "intensity_moderate": 0,
     "intensity_vigorous": 0
   },
   "sleep": {
-    "date": "2026-11-27",
-    "total": "8h 12m",
-    "total_s": 29520,
-    "deep": "0h 03m",
-    "deep_s": 180,
-    "light": "5h 15m",
-    "light_s": 18900,
-    "rem": "2h 54m",
-    "rem_s": 10440,
-    "awake": "0h 10m",
-    "awake_s": 600,
+    "date": "2026-11-28",
+    "total": "6h 44m",
+    "total_s": 24240,
+    "deep": "0h 58m",
+    "deep_s": 3480,
+    "light": "3h 21m",
+    "light_s": 12060,
+    "rem": "2h 25m",
+    "rem_s": 8700,
+    "awake": "0h 03m",
+    "awake_s": 180,
     "score": null,
-    "avg_spo2": 92.0,
+    "avg_spo2": 91.0,
     "avg_respiration": 13.0,
     "hrv_last_night": null,
     "hrv_5day": null,
     "hrv_status": null
   },
   "heart_rate": {
-    "resting": 57,
-    "max": 126,
-    "min": 55
+    "resting": 60,
+    "max": 120,
+    "min": 60
   },
   "recent_activities": [
     {
@@ -19277,11 +19277,6 @@
   ],
   "steps_history": [
     {
-      "date": "2025-11-28",
-      "steps": 8101,
-      "goal": 11000
-    },
-    {
       "date": "2025-11-29",
       "steps": 7247,
       "goal": 11000
@@ -21098,7 +21093,12 @@
     },
     {
       "date": "2026-11-28",
-      "steps": 5384,
+      "steps": 34752,
+      "goal": 11000
+    },
+    {
+      "date": "2026-11-29",
+      "steps": 1856,
       "goal": 11000
     }
   ],
@@ -30518,13 +30518,6 @@
     "hrv": [],
     "sleep": [
       {
-        "date": "2026-08-31",
-        "score": null,
-        "total_s": 33540,
-        "deep_s": 1860,
-        "rem_s": 12480
-      },
-      {
         "date": "2026-09-01",
         "score": null,
         "total_s": 27420,
@@ -31139,13 +31132,16 @@
         "total_s": 24240,
         "deep_s": 3480,
         "rem_s": 8700
+      },
+      {
+        "date": "2026-11-29",
+        "score": null,
+        "total_s": 27180,
+        "deep_s": 8520,
+        "rem_s": 2040
       }
     ],
     "resting_hr": [
-      {
-        "date": "2026-08-31",
-        "value": 61
-      },
       {
         "date": "2026-09-01",
         "value": 54
@@ -31501,6 +31497,10 @@
       {
         "date": "2026-11-28",
         "value": 57
+      },
+      {
+        "date": "2026-11-29",
+        "value": 60
       }
     ]
   }
